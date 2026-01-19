@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Odoo
+*.conf
+.env
+.venv/
+venv/
+*.log
+filestore/
+sessions/
+
+# OS
+.DS_Store
+Thumbs.db

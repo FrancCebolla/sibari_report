@@ -1,0 +1,70 @@
+/* 1. Cargar Fuentes */
+@font-face {
+    font-family: 'Good Times';
+    src: url('/sibari_reports/static/src/fonts/GoodTimes.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Caveat';
+    src: url('/sibari_reports/static/src/fonts/Caveat-Regular.ttf') format('truetype');
+}
+@font-face {
+    font-family: 'Inter';
+    src: url('/sibari_reports/static/src/fonts/Inter-Regular.ttf') format('truetype');
+}
+
+/* 2. Aplicar Fuentes Generales */
+body {
+    font-family: 'Inter', sans-serif !important;
+    color: #000 !important;
+}
+
+/* Títulos grandes en Good Times */
+h1, h2, .h1, .h2 {
+    font-family: 'Good Times', sans-serif !important;
+    text-transform: uppercase;
+}
+
+/* Subtítulos o notas en Caveat */
+h3, h4, .h3, .h4, .text-script {
+    font-family: 'Caveat', cursive !important;
+    font-size: 1.5rem;
+}
+
+/* 3. Estilos Específicos del Reporte Sibari */
+.sibari-header {
+    border-bottom: 2px solid #000;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.sibari-company-name {
+    font-family: 'Good Times', sans-serif;
+    font-size: 22px;
+    margin-bottom: 5px;
+    line-height: 1.1;
+}
+
+.sibari-details {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.sibari-footer-slogan {
+    font-family: 'Good Times', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Tablas: Cabeceras en Negro y Mayúsculas */
+.table thead th {
+    background-color: transparent !important;
+    border-bottom: 2px solid #000 !important;
+    color: #000 !important;
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+}
